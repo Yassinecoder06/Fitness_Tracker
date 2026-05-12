@@ -1,4 +1,4 @@
--- Auto-generated from scripts/import_foods.py
+-- Auto-generated from importation/import_foods.py
 -- Source: OpenFoodFacts (direct image URLs)
 
 -- Upsert rows that have source_product_id
